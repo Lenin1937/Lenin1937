@@ -1,4 +1,4 @@
-﻿# AIR RISE INC and REVOLD
+# AIR RISE INC and REVOLD
 
 ## Who we are
 
