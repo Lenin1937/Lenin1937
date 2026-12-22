@@ -27,4 +27,6 @@ These GitHub pages and the About sites below are public. No GitHub account is re
 
 Each About pack has a public accessibility page. Those pages say what the GitHub Pages already do, and they do not claim a third-party WCAG certificate.
 
+Profile notes: [ACCESSIBILITY.md](ACCESSIBILITY.md)
+
 Company contact: `alert@airriseinc.com`
